@@ -1,0 +1,5 @@
+Técnica,Tipo de dato,Dimensiones antes,Dimensiones después,¿Supervisada?,Hallazgo para el proyecto
+PCA,"Audio (MFCC, RMS, ZCR, centroide) e imágenes HOG",32 / 1764,11 / 119 (90 % var.); 2 para gráfica,No,"11 de 32 comp. resumen el audio (PC1 = timbre/hablante); en 2D no separa comandos (exactitud 0.39). En HOG, PC1 aísla las capturas sin QR."
+NMF,Texto (TF-IDF de logs),325,5 temas,No,5 temas interpretables de incidencias (pureza 97%); prioriza expiración del token y offline.
+ICA,Audio: 3 micrófonos con mezcla de 2 voces + torniquete,3 señales mezcladas,3 fuentes independientes,No,Recupera las fuentes (r≈1.00) vs PCA (r≈0.90); útil para limpiar comandos de voz.
+LDA,Imágenes HOG por clase de QR y audio por comando,1764 / 32,3 (C−1),Sí,Audio: 0.98 con 3 dim. vs PCA 2D 0.39. Imágenes: PCA(20)+LDA 0.93. Clasificador ligero para el escáner offline.

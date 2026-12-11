@@ -1,0 +1,144 @@
+{
+  "modelo": "SARIMA(1,1,1)(0,1,1,7)",
+  "generado": "2026-12-11",
+  "capacidad_por_worker": 1500,
+  "workers_actuales": 3,
+  "umbral": 0.85,
+  "dias_a_escalar": [
+    "Thu 03-Dec",
+    "Fri 04-Dec",
+    "Tue 08-Dec",
+    "Thu 10-Dec",
+    "Fri 11-Dec",
+    "Mon 14-Dec"
+  ],
+  "max_workers_necesarios": 4,
+  "pronostico": [
+    {
+      "fecha": "2026-12-01",
+      "pronostico": 3520.0,
+      "li_95": 3335.0,
+      "ls_95": 3705.0,
+      "dia": "Tuesday",
+      "workers_necesarios": 3,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-02",
+      "pronostico": 3353.0,
+      "li_95": 3147.0,
+      "ls_95": 3560.0,
+      "dia": "Wednesday",
+      "workers_necesarios": 3,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-03",
+      "pronostico": 3673.0,
+      "li_95": 3461.0,
+      "ls_95": 3885.0,
+      "dia": "Thursday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    },
+    {
+      "fecha": "2026-12-04",
+      "pronostico": 3975.0,
+      "li_95": 3761.0,
+      "ls_95": 4189.0,
+      "dia": "Friday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    },
+    {
+      "fecha": "2026-12-05",
+      "pronostico": 2311.0,
+      "li_95": 2097.0,
+      "ls_95": 2525.0,
+      "dia": "Saturday",
+      "workers_necesarios": 2,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-06",
+      "pronostico": 2073.0,
+      "li_95": 1859.0,
+      "ls_95": 2287.0,
+      "dia": "Sunday",
+      "workers_necesarios": 2,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-07",
+      "pronostico": 3565.0,
+      "li_95": 3350.0,
+      "ls_95": 3779.0,
+      "dia": "Monday",
+      "workers_necesarios": 3,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-08",
+      "pronostico": 3636.0,
+      "li_95": 3410.0,
+      "ls_95": 3862.0,
+      "dia": "Tuesday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    },
+    {
+      "fecha": "2026-12-09",
+      "pronostico": 3435.0,
+      "li_95": 3206.0,
+      "ls_95": 3664.0,
+      "dia": "Wednesday",
+      "workers_necesarios": 3,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-10",
+      "pronostico": 3738.0,
+      "li_95": 3508.0,
+      "ls_95": 3968.0,
+      "dia": "Thursday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    },
+    {
+      "fecha": "2026-12-11",
+      "pronostico": 4031.0,
+      "li_95": 3801.0,
+      "ls_95": 4262.0,
+      "dia": "Friday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    },
+    {
+      "fecha": "2026-12-12",
+      "pronostico": 2364.0,
+      "li_95": 2133.0,
+      "ls_95": 2594.0,
+      "dia": "Saturday",
+      "workers_necesarios": 3,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-13",
+      "pronostico": 2123.0,
+      "li_95": 1892.0,
+      "ls_95": 2354.0,
+      "dia": "Sunday",
+      "workers_necesarios": 2,
+      "accion": "ok"
+    },
+    {
+      "fecha": "2026-12-14",
+      "pronostico": 3614.0,
+      "li_95": 3383.0,
+      "ls_95": 3844.0,
+      "dia": "Monday",
+      "workers_necesarios": 4,
+      "accion": "ESCALAR"
+    }
+  ]
+}

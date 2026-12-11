@@ -1,0 +1,21 @@
+{
+  "pregunta": "Incidencias, clasificación de capturas y picos de validación del sistema de QR dinámicos",
+  "temas_incidencias": [
+    "Lectura de cámara / iluminación",
+    "Firma Ed25519 / integridad",
+    "Conectividad y sincronización offline",
+    "Expiración / TTL del token",
+    "Rendimiento y latencia de la API"
+  ],
+  "exactitud_pca_lda_imagenes_cv": 0.9349999999999999,
+  "exactitud_lda_audio_cv": 0.9833333333333334,
+  "mejor_modelo_series": "SARIMA(1,1,1)(0,1,1,7)",
+  "dias_a_escalar": [
+    "Thu 03-Dec",
+    "Fri 04-Dec",
+    "Tue 08-Dec",
+    "Thu 10-Dec",
+    "Fri 11-Dec",
+    "Mon 14-Dec"
+  ]
+}

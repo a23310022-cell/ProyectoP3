@@ -1,0 +1,87 @@
+[
+  {
+    "tema": 1,
+    "nombre": "Firma Ed25519 / integridad",
+    "top10": [
+      "firm",
+      "codig viej",
+      "rot",
+      "rot llav",
+      "viej marc",
+      "despu rot",
+      "marc firm",
+      "incorrect",
+      "llav",
+      "llav codig"
+    ],
+    "documentos": 60
+  },
+  {
+    "tema": 2,
+    "nombre": "Conectividad y sincronización offline",
+    "top10": [
+      "mod",
+      "conexion",
+      "offlin",
+      "mod offlin",
+      "senal",
+      "senal app",
+      "entra mod",
+      "estacion senal",
+      "mod conexion",
+      "app entra"
+    ],
+    "documentos": 60
+  },
+  {
+    "tema": 3,
+    "nombre": "Lectura de cámara / iluminación",
+    "top10": [
+      "pantall",
+      "cam",
+      "codig",
+      "escan",
+      "reflej",
+      "impid",
+      "impid leer",
+      "reflej pantall",
+      "leer codig",
+      "pantall impid"
+    ],
+    "documentos": 68
+  },
+  {
+    "tema": 4,
+    "nombre": "Rendimiento y latencia de la API",
+    "top10": [
+      "endpoint valid",
+      "endpoint",
+      "hor",
+      "hor pic",
+      "pic",
+      "valid respondi",
+      "respondi hor",
+      "respondi",
+      "valid",
+      "consult bas"
+    ],
+    "documentos": 52
+  },
+  {
+    "tema": 5,
+    "nombre": "Expiración / TTL del token",
+    "top10": [
+      "tok",
+      "caduc",
+      "expir",
+      "cort",
+      "venci ventan",
+      "venci",
+      "sal",
+      "segund cort",
+      "sal venci",
+      "ventan"
+    ],
+    "documentos": 60
+  }
+]
