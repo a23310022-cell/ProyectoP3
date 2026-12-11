@@ -1,0 +1,19 @@
+nombre,zona,origen,tipo,n_archivos,fecha,responsable,descripcion
+raw/series,raw,Tabla de validaciones del servidor,tabular .csv,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)","Validaciones diarias online/offline, rechazos y latencia p95"
+raw/texto,raw,Logs de la API / tickets de soporte (simulados),texto .txt,300,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Incidencias de validación en español con fecha y tipo
+raw/audio,raw,Free Spoken Digit Dataset (GitHub),audio .wav,120,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)","Clips de voz 8 kHz usados como comandos (0 cancelar,1 escanear,2 sincronizar,3 generar QR)"
+raw/imagenes,raw,Generador QR del backend (qrcode + Fernet + Ed25519),imagen .png,200,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)","Capturas simuladas de la cámara del escáner, 4 clases"
+processed/imagenes_hog.parquet,processed,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",200×1764 descriptores HOG
+processed/texto_limpio.parquet,processed,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Texto limpio y con stemming de 300 logs
+processed/imagenes_pixeles_64.parquet,processed,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",200×4096 píxeles 64×64 normalizados
+processed/audio_caracteristicas.parquet,processed,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)","120×32: MFCC(13) media/std, RMS, ZCR, centroide por clip"
+processed/texto_tfidf.parquet,processed,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Matriz TF-IDF (uni+bigramas) de los logs
+curated/pronostico_validaciones.json,curated,notebook Actividad_3P,json,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Pronóstico + decisión de escalamiento para la API/Dashboard
+curated/clasificacion_exactitud.csv,curated,notebook Actividad_3P,csv,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Exactitud del clasificador: original vs PCA vs LDA
+curated/tabla_comparativa_reduccion.csv,curated,notebook Actividad_3P,csv,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Tabla comparativa PCA/NMF/ICA/LDA
+curated/pronostico_validaciones.parquet,curated,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Pronóstico SARIMA 14 días con IC 95 %
+curated/modelo_lda_imagenes.joblib,curated,notebook Actividad_3P,joblib,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Pipeline HOG→LDA→LogReg para clasificar capturas
+curated/comparacion_arima.csv,curated,notebook Actividad_3P,csv,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",resultado derivado
+curated/resumen_hallazgos.json,curated,notebook Actividad_3P,json,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",resultado derivado
+curated/nmf_temas.json,curated,notebook Actividad_3P,json,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Temas de incidencias (top-10 palabras por tema)
+curated/pca_audio_componentes.parquet,curated,notebook Actividad_3P,parquet,1,2026-12-11,"José Andrés Luna Méndez (23310022, 7B)",Proyección PCA de comandos de voz

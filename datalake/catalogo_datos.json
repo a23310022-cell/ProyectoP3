@@ -1,0 +1,182 @@
+[
+  {
+    "nombre":"raw\/series",
+    "zona":"raw",
+    "origen":"Tabla de validaciones del servidor",
+    "tipo":"tabular .csv",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Validaciones diarias online\/offline, rechazos y latencia p95"
+  },
+  {
+    "nombre":"raw\/texto",
+    "zona":"raw",
+    "origen":"Logs de la API \/ tickets de soporte (simulados)",
+    "tipo":"texto .txt",
+    "n_archivos":300,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Incidencias de validación en español con fecha y tipo"
+  },
+  {
+    "nombre":"raw\/audio",
+    "zona":"raw",
+    "origen":"Free Spoken Digit Dataset (GitHub)",
+    "tipo":"audio .wav",
+    "n_archivos":120,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Clips de voz 8 kHz usados como comandos (0 cancelar,1 escanear,2 sincronizar,3 generar QR)"
+  },
+  {
+    "nombre":"raw\/imagenes",
+    "zona":"raw",
+    "origen":"Generador QR del backend (qrcode + Fernet + Ed25519)",
+    "tipo":"imagen .png",
+    "n_archivos":200,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Capturas simuladas de la cámara del escáner, 4 clases"
+  },
+  {
+    "nombre":"processed\/imagenes_hog.parquet",
+    "zona":"processed",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"200×1764 descriptores HOG"
+  },
+  {
+    "nombre":"processed\/texto_limpio.parquet",
+    "zona":"processed",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Texto limpio y con stemming de 300 logs"
+  },
+  {
+    "nombre":"processed\/imagenes_pixeles_64.parquet",
+    "zona":"processed",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"200×4096 píxeles 64×64 normalizados"
+  },
+  {
+    "nombre":"processed\/audio_caracteristicas.parquet",
+    "zona":"processed",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"120×32: MFCC(13) media\/std, RMS, ZCR, centroide por clip"
+  },
+  {
+    "nombre":"processed\/texto_tfidf.parquet",
+    "zona":"processed",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Matriz TF-IDF (uni+bigramas) de los logs"
+  },
+  {
+    "nombre":"curated\/pronostico_validaciones.json",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"json",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Pronóstico + decisión de escalamiento para la API\/Dashboard"
+  },
+  {
+    "nombre":"curated\/clasificacion_exactitud.csv",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"csv",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Exactitud del clasificador: original vs PCA vs LDA"
+  },
+  {
+    "nombre":"curated\/tabla_comparativa_reduccion.csv",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"csv",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Tabla comparativa PCA\/NMF\/ICA\/LDA"
+  },
+  {
+    "nombre":"curated\/pronostico_validaciones.parquet",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Pronóstico SARIMA 14 días con IC 95 %"
+  },
+  {
+    "nombre":"curated\/modelo_lda_imagenes.joblib",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"joblib",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Pipeline HOG→LDA→LogReg para clasificar capturas"
+  },
+  {
+    "nombre":"curated\/comparacion_arima.csv",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"csv",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"resultado derivado"
+  },
+  {
+    "nombre":"curated\/resumen_hallazgos.json",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"json",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"resultado derivado"
+  },
+  {
+    "nombre":"curated\/nmf_temas.json",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"json",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Temas de incidencias (top-10 palabras por tema)"
+  },
+  {
+    "nombre":"curated\/pca_audio_componentes.parquet",
+    "zona":"curated",
+    "origen":"notebook Actividad_3P",
+    "tipo":"parquet",
+    "n_archivos":1,
+    "fecha":"2026-12-11",
+    "responsable":"José Andrés Luna Méndez (23310022, 7B)",
+    "descripcion":"Proyección PCA de comandos de voz"
+  }
+]
