@@ -1,0 +1,4 @@
+fecha: 2026-08-19
+tipo: modo_offline
+
+Log app react: la sincronizacion pendiente tardo 5 minutos al recuperar la red urgente.

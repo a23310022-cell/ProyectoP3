@@ -1,0 +1,4 @@
+fecha: 2026-05-20
+tipo: modo_offline
+
+Soporte: sin conexion a internet el escaner valido en modo offline con la cache local. sin conexion a internet el escaner valido en modo offline con la cache local no es la primera vez!!

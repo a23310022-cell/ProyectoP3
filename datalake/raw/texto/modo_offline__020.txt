@@ -1,0 +1,4 @@
+fecha: 2026-08-01
+tipo: modo_offline
+
+Incidencia: el modo offline funciona pero no puede revisar revocaciones recientes. la sincronizacion pendiente tardo 30 minutos al recuperar la red desde iphone...

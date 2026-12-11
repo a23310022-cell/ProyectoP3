@@ -1,0 +1,4 @@
+fecha: 2026-08-13
+tipo: modo_offline
+
+Soporte: la sincronizacion pendiente tardo 5 minutos al recuperar la red en la sucursal centro.

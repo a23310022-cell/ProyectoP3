@@ -1,0 +1,4 @@
+fecha: 2026-10-02
+tipo: lectura_camara
+
+Soporte: lectura lenta en celulares de gama baja, tarda 5 segundos en reconocer. reflejo en la pantalla del usuario impide leer el codigo no es la primera vez...

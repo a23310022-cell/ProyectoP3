@@ -1,0 +1,4 @@
+fecha: 2026-10-31
+tipo: rendimiento_servidor
+
+Log app react: la latencia de la validacion online subio y la fila se hizo larga desde android.

@@ -1,0 +1,4 @@
+fecha: 2026-11-18
+tipo: lectura_camara
+
+Reporte de usuario: reflejo en la pantalla del usuario impide leer el codigo no es la primera vez.

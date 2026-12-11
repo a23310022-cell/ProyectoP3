@@ -1,0 +1,4 @@
+fecha: 2026-07-02
+tipo: firma_invalida
+
+Ticket: la verificacion ed25519 fallo, la firma no coincide con la clave publica. la clave publica cacheada en el dispositivo no corresponde a la del servidor con la version 2.1 de la app...

@@ -1,0 +1,4 @@
+fecha: 2026-06-02
+tipo: token_expirado
+
+Soporte: token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado. error de expiracion: el timestamp del token es anterior al permitido no es la primera vez.

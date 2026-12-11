@@ -1,0 +1,4 @@
+fecha: 2026-07-07
+tipo: modo_offline
+
+Ticket: en el estacionamiento no hay señal y la app entra a modo sin conexion en la sucursal centro!!

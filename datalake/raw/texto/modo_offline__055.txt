@@ -1,0 +1,4 @@
+fecha: 2026-05-17
+tipo: modo_offline
+
+Incidencia: la cola de validaciones offline crecio y se duplicaron algunos registros paso varias veces hoy.

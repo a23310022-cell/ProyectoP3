@@ -1,0 +1,4 @@
+fecha: 2026-05-25
+tipo: lectura_camara
+
+Guardia de acceso: la camara trasera no abre en el navegador y no se puede escanear desde iphone.

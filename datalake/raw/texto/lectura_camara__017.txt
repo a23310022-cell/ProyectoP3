@@ -1,0 +1,4 @@
+fecha: 2026-08-05
+tipo: lectura_camara
+
+Incidencia: lectura lenta en celulares de gama baja, tarda 5 segundos en reconocer. la camara no enfoca el qr con poca luz en la entrada en la sucursal centro.

@@ -1,0 +1,4 @@
+fecha: 2026-08-05
+tipo: lectura_camara
+
+Guardia de acceso: reflejo en la pantalla del usuario impide leer el codigo desde iphone.

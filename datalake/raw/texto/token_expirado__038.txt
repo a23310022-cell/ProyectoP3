@@ -1,0 +1,4 @@
+fecha: 2026-11-22
+tipo: token_expirado
+
+Incidencia: los usuarios reclaman que el codigo caduca mientras hacen fila en la entrada. me sale que el qr ya vencio, la ventana de 30 segundos es muy corta desde iphone.

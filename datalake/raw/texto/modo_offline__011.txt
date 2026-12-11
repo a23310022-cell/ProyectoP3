@@ -1,0 +1,4 @@
+fecha: 2026-08-06
+tipo: modo_offline
+
+Sin conexion a internet el escaner valido en modo offline con la cache local. en el estacionamiento no hay señal y la app entra a modo sin conexion con la version 2.1 de la app!!

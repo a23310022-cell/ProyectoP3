@@ -1,0 +1,4 @@
+fecha: 2026-11-23
+tipo: rendimiento_servidor
+
+Ticket: timeout al consultar la base de datos de tokens revocados. timeout al consultar la base de datos de tokens revocados en la sucursal centro.

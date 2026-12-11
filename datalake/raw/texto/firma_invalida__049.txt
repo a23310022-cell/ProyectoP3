@@ -1,0 +1,4 @@
+fecha: 2026-07-11
+tipo: firma_invalida
+
+Incidencia: error de integridad al verificar la firma digital del codigo. despues de rotar las llaves los codigos viejos marcan firma incorrecta...

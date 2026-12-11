@@ -1,0 +1,4 @@
+fecha: 2026-10-11
+tipo: rendimiento_servidor
+
+Guardia de acceso: el uso de cpu del servidor llego al limite durante el acceso masivo en la sucursal centro.

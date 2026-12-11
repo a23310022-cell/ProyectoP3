@@ -1,0 +1,4 @@
+fecha: 2026-10-12
+tipo: firma_invalida
+
+Log app react: la verificacion ed25519 fallo, la firma no coincide con la clave publica en la sucursal centro!!

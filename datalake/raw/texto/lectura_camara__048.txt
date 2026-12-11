@@ -1,0 +1,4 @@
+fecha: 2026-06-11
+tipo: lectura_camara
+
+Soporte: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo con la version 2.1 de la app.

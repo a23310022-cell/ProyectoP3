@@ -1,0 +1,4 @@
+fecha: 2026-06-27
+tipo: lectura_camara
+
+El qr impreso esta arrugado y la deteccion falla varias veces en la sucursal centro!!

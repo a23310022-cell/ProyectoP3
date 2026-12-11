@@ -1,0 +1,4 @@
+fecha: 2026-08-05
+tipo: modo_offline
+
+Ticket: registros guardados en local no se subieron al servidor despues de reconectar urgente.

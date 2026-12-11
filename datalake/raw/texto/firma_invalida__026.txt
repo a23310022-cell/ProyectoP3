@@ -1,0 +1,4 @@
+fecha: 2026-10-23
+tipo: firma_invalida
+
+Log app react: error de integridad al verificar la firma digital del codigo por favor revisar...

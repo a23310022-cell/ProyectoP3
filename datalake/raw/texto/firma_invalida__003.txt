@@ -1,0 +1,4 @@
+fecha: 2026-05-18
+tipo: firma_invalida
+
+Error de integridad al verificar la firma digital del codigo no es la primera vez!!

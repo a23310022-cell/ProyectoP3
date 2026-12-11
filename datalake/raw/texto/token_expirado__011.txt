@@ -1,0 +1,4 @@
+fecha: 2026-07-27
+tipo: token_expirado
+
+El qr dinamico se regenera muy rapido y la camara no alcanza a leerlo con la version 2.1 de la app.

@@ -1,0 +1,4 @@
+fecha: 2026-10-24
+tipo: token_expirado
+
+Soporte: el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado desde iphone!!

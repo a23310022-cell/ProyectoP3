@@ -1,0 +1,4 @@
+fecha: 2026-05-19
+tipo: firma_invalida
+
+Soporte: la verificacion ed25519 fallo, la firma no coincide con la clave publica. error de integridad al verificar la firma digital del codigo en la sucursal centro.

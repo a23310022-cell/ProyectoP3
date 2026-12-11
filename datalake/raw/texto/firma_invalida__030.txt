@@ -1,0 +1,4 @@
+fecha: 2026-08-28
+tipo: firma_invalida
+
+Reporte de usuario: alguien intento usar una captura modificada del qr y el sistema la rechazo en la sucursal centro...

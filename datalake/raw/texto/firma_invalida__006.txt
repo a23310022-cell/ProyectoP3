@@ -1,0 +1,4 @@
+fecha: 2026-07-14
+tipo: firma_invalida
+
+Reporte de usuario: la verificacion ed25519 fallo, la firma no coincide con la clave publica. despues de rotar las llaves los codigos viejos marcan firma incorrecta con la version 2.1 de la app!!

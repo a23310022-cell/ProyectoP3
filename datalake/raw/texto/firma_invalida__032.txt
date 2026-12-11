@@ -1,0 +1,4 @@
+fecha: 2026-05-20
+tipo: firma_invalida
+
+Log app react: la clave publica cacheada en el dispositivo no corresponde a la del servidor en el evento del sabado!!

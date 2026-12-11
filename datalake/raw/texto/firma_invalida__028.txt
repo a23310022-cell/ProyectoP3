@@ -1,0 +1,4 @@
+fecha: 2026-05-04
+tipo: firma_invalida
+
+Reporte de usuario: despues de rotar las llaves los codigos viejos marcan firma incorrecta no es la primera vez!!

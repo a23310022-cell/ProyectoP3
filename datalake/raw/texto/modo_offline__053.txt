@@ -1,0 +1,4 @@
+fecha: 2026-05-11
+tipo: modo_offline
+
+Sin conexion a internet el escaner valido en modo offline con la cache local. registros guardados en local no se subieron al servidor despues de reconectar en la sucursal centro.

@@ -1,0 +1,4 @@
+fecha: 2026-05-13
+tipo: modo_offline
+
+Incidencia: en el estacionamiento no hay señal y la app entra a modo sin conexion urgente.

@@ -1,0 +1,4 @@
+fecha: 2026-05-08
+tipo: lectura_camara
+
+Reporte de usuario: la camara no enfoca el qr con poca luz en la entrada. reflejo en la pantalla del usuario impide leer el codigo paso varias veces hoy.

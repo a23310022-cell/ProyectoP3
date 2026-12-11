@@ -1,0 +1,4 @@
+fecha: 2026-08-09
+tipo: firma_invalida
+
+Reporte de usuario: qr alterado detectado: firma invalida en el payload recibido. error de integridad al verificar la firma digital del codigo desde iphone.

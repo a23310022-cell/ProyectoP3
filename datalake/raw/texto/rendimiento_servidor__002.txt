@@ -1,0 +1,4 @@
+fecha: 2026-07-10
+tipo: rendimiento_servidor
+
+Reporte de usuario: el endpoint de validacion respondio en 120 ms en hora pico.

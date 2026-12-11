@@ -1,0 +1,4 @@
+fecha: 2026-07-08
+tipo: lectura_camara
+
+Reporte de usuario: la camara no enfoca el qr con poca luz en la entrada. la camara no enfoca el qr con poca luz en la entrada desde android.

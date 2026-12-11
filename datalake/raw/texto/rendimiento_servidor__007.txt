@@ -1,0 +1,4 @@
+fecha: 2026-10-28
+tipo: rendimiento_servidor
+
+Incidencia: el uso de cpu del servidor llego al limite durante el acceso masivo. timeout al consultar la base de datos de tokens revocados en el evento del sabado.

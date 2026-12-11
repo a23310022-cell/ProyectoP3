@@ -1,0 +1,4 @@
+fecha: 2026-06-27
+tipo: token_expirado
+
+El qr dinamico se regenera muy rapido y la camara no alcanza a leerlo. error de expiracion: el timestamp del token es anterior al permitido no es la primera vez.

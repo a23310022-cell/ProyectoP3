@@ -1,0 +1,4 @@
+fecha: 2026-09-08
+tipo: token_expirado
+
+Guardia de acceso: error de expiracion: el timestamp del token es anterior al permitido desde android...

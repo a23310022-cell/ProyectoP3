@@ -1,0 +1,4 @@
+fecha: 2026-09-02
+tipo: rendimiento_servidor
+
+Reporte de usuario: la latencia de la validacion online subio y la fila se hizo larga. tiempo de respuesta alto del servidor python durante el evento desde iphone...

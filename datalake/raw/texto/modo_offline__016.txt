@@ -1,0 +1,4 @@
+fecha: 2026-11-08
+tipo: modo_offline
+
+Soporte: en el estacionamiento no hay señal y la app entra a modo sin conexion.

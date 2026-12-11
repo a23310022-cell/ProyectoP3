@@ -1,0 +1,4 @@
+fecha: 2026-09-21
+tipo: token_expirado
+
+El codigo qr expiro antes de que el guardia lo escaneara, marca token caducado. me sale que el qr ya vencio, la ventana de 30 segundos es muy corta por favor revisar...

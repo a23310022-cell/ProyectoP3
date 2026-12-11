@@ -1,0 +1,4 @@
+fecha: 2026-08-30
+tipo: firma_invalida
+
+Reporte de usuario: la clave publica cacheada en el dispositivo no corresponde a la del servidor. despues de rotar las llaves los codigos viejos marcan firma incorrecta desde iphone!!

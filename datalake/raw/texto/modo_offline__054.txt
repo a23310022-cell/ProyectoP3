@@ -1,0 +1,4 @@
+fecha: 2026-05-14
+tipo: modo_offline
+
+Incidencia: el modo offline funciona pero no puede revisar revocaciones recientes. el modo offline funciona pero no puede revisar revocaciones recientes con la version 2.1 de la app.

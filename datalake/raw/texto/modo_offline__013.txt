@@ -1,0 +1,4 @@
+fecha: 2026-11-05
+tipo: modo_offline
+
+Ticket: el modo offline funciona pero no puede revisar revocaciones recientes. la cola de validaciones offline crecio y se duplicaron algunos registros desde iphone.

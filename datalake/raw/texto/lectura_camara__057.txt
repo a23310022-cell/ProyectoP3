@@ -1,0 +1,4 @@
+fecha: 2026-10-15
+tipo: lectura_camara
+
+Log app react: el qr impreso esta arrugado y la deteccion falla varias veces con la version 2.1 de la app!!

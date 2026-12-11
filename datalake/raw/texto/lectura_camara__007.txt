@@ -1,0 +1,4 @@
+fecha: 2026-05-14
+tipo: lectura_camara
+
+Guardia de acceso: lectura lenta en celulares de gama baja, tarda 5 segundos en reconocer. el escaner no detecta el codigo cuando la pantalla tiene mucho brillo.

@@ -1,0 +1,4 @@
+fecha: 2026-11-30
+tipo: modo_offline
+
+Ticket: en el estacionamiento no hay señal y la app entra a modo sin conexion en el evento del sabado.

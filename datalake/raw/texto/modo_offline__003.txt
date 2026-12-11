@@ -1,0 +1,4 @@
+fecha: 2026-06-21
+tipo: modo_offline
+
+En el estacionamiento no hay señal y la app entra a modo sin conexion en el evento del sabado...

@@ -1,0 +1,4 @@
+fecha: 2026-09-01
+tipo: lectura_camara
+
+Ticket: el qr impreso esta arrugado y la deteccion falla varias veces desde android...

@@ -1,0 +1,4 @@
+fecha: 2026-07-04
+tipo: token_expirado
+
+Guardia de acceso: token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado. me sale que el qr ya vencio, la ventana de 900 segundos es muy corta desde iphone!!

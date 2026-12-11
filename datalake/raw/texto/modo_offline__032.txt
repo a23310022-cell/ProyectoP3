@@ -1,0 +1,4 @@
+fecha: 2026-05-10
+tipo: modo_offline
+
+Soporte: el modo offline funciona pero no puede revisar revocaciones recientes. la cola de validaciones offline crecio y se duplicaron algunos registros desde iphone!!

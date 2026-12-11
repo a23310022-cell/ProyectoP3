@@ -1,0 +1,4 @@
+fecha: 2026-08-12
+tipo: firma_invalida
+
+Reporte de usuario: alguien intento usar una captura modificada del qr y el sistema la rechazo. qr alterado detectado: firma invalida en el payload recibido en el evento del sabado!!

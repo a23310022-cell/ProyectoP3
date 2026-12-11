@@ -1,0 +1,4 @@
+fecha: 2026-08-06
+tipo: lectura_camara
+
+Soporte: la camara no enfoca el qr con poca luz en la entrada. lectura lenta en celulares de gama baja, tarda 30 segundos en reconocer con la version 2.1 de la app!!

@@ -1,0 +1,4 @@
+fecha: 2026-08-19
+tipo: firma_invalida
+
+Despues de rotar las llaves los codigos viejos marcan firma incorrecta por favor revisar.

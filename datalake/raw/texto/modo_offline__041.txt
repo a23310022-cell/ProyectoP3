@@ -1,0 +1,4 @@
+fecha: 2026-09-24
+tipo: modo_offline
+
+Guardia de acceso: la sincronizacion pendiente tardo 10 minutos al recuperar la red. la cola de validaciones offline crecio y se duplicaron algunos registros urgente.

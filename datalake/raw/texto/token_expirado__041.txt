@@ -1,0 +1,4 @@
+fecha: 2026-11-21
+tipo: token_expirado
+
+Ticket: token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado.

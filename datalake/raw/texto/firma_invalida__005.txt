@@ -1,0 +1,4 @@
+fecha: 2026-07-07
+tipo: firma_invalida
+
+Ticket: qr alterado detectado: firma invalida en el payload recibido por favor revisar!!

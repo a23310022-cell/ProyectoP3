@@ -1,0 +1,4 @@
+fecha: 2026-05-20
+tipo: firma_invalida
+
+La verificacion ed25519 fallo, la firma no coincide con la clave publica. la verificacion ed25519 fallo, la firma no coincide con la clave publica desde android...

@@ -1,0 +1,4 @@
+fecha: 2026-09-25
+tipo: token_expirado
+
+Incidencia: el qr dinamico se regenera muy rapido y la camara no alcanza a leerlo. me sale que el qr ya vencio, la ventana de 900 segundos es muy corta en el evento del sabado.

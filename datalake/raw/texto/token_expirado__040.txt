@@ -1,0 +1,4 @@
+fecha: 2026-10-16
+tipo: token_expirado
+
+Ticket: me sale que el qr ya vencio, la ventana de 5 segundos es muy corta. el qr dinamico se regenera muy rapido y la camara no alcanza a leerlo no es la primera vez...

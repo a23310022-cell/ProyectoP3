@@ -1,0 +1,4 @@
+fecha: 2026-10-04
+tipo: token_expirado
+
+El codigo qr expiro antes de que el guardia lo escaneara, marca token caducado en la sucursal centro.

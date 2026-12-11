@@ -1,0 +1,4 @@
+fecha: 2026-07-09
+tipo: firma_invalida
+
+Guardia de acceso: la clave publica cacheada en el dispositivo no corresponde a la del servidor. la clave publica cacheada en el dispositivo no corresponde a la del servidor en el evento del sabado.

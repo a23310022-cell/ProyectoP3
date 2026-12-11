@@ -1,0 +1,4 @@
+fecha: 2026-07-02
+tipo: lectura_camara
+
+Reporte de usuario: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo. el qr impreso esta arrugado y la deteccion falla varias veces por favor revisar...

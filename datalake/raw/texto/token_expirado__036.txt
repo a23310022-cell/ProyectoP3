@@ -1,0 +1,4 @@
+fecha: 2026-10-07
+tipo: token_expirado
+
+Reporte de usuario: el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado. el qr dinamico se regenera muy rapido y la camara no alcanza a leerlo en el evento del sabado...

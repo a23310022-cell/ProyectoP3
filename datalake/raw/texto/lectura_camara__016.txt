@@ -1,0 +1,4 @@
+fecha: 2026-09-08
+tipo: lectura_camara
+
+Soporte: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo urgente!!

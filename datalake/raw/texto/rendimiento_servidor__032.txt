@@ -1,0 +1,4 @@
+fecha: 2026-06-24
+tipo: rendimiento_servidor
+
+Guardia de acceso: tiempo de respuesta alto del servidor python durante el evento no es la primera vez.

@@ -1,0 +1,4 @@
+fecha: 2026-10-14
+tipo: modo_offline
+
+Log app react: en el estacionamiento no hay señal y la app entra a modo sin conexion con la version 2.1 de la app.

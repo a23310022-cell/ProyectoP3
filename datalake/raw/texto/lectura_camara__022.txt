@@ -1,0 +1,4 @@
+fecha: 2026-07-24
+tipo: lectura_camara
+
+Reporte de usuario: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo en el evento del sabado...

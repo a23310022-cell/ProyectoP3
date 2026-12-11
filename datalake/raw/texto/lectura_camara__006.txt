@@ -1,0 +1,4 @@
+fecha: 2026-09-09
+tipo: lectura_camara
+
+Soporte: la camara no enfoca el qr con poca luz en la entrada. el escaner no detecta el codigo cuando la pantalla tiene mucho brillo urgente...

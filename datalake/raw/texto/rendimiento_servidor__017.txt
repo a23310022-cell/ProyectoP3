@@ -1,0 +1,4 @@
+fecha: 2026-09-04
+tipo: rendimiento_servidor
+
+Incidencia: el endpoint de validacion respondio en 15 ms en hora pico paso varias veces hoy...

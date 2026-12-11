@@ -1,0 +1,4 @@
+fecha: 2026-08-01
+tipo: rendimiento_servidor
+
+El uso de cpu del servidor llego al limite durante el acceso masivo. tiempo de respuesta alto del servidor python durante el evento paso varias veces hoy.

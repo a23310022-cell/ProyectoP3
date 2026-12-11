@@ -1,0 +1,4 @@
+fecha: 2026-06-11
+tipo: lectura_camara
+
+Lectura lenta en celulares de gama baja, tarda 800 segundos en reconocer. el qr impreso esta arrugado y la deteccion falla varias veces desde android!!

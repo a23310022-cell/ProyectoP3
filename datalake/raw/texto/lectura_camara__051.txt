@@ -1,0 +1,4 @@
+fecha: 2026-05-09
+tipo: lectura_camara
+
+Ticket: lectura lenta en celulares de gama baja, tarda 10 segundos en reconocer. la camara no enfoca el qr con poca luz en la entrada urgente...

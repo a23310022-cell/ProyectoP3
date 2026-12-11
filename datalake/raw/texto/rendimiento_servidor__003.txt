@@ -1,0 +1,4 @@
+fecha: 2026-05-28
+tipo: rendimiento_servidor
+
+Log app react: timeout al consultar la base de datos de tokens revocados. el endpoint de validacion respondio en 30 ms en hora pico desde iphone.

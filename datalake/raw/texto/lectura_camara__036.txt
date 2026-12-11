@@ -1,0 +1,4 @@
+fecha: 2026-07-29
+tipo: lectura_camara
+
+Reporte de usuario: el qr impreso esta arrugado y la deteccion falla varias veces.

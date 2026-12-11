@@ -1,0 +1,4 @@
+fecha: 2026-11-21
+tipo: rendimiento_servidor
+
+Soporte: tiempo de respuesta alto del servidor python durante el evento paso varias veces hoy.

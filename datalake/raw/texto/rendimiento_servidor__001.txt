@@ -1,0 +1,4 @@
+fecha: 2026-09-09
+tipo: rendimiento_servidor
+
+Ticket: muchas peticiones simultaneas saturaron la api de verificacion. la latencia de la validacion online subio y la fila se hizo larga paso varias veces hoy...

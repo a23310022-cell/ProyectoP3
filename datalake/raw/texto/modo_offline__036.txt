@@ -1,0 +1,4 @@
+fecha: 2026-10-15
+tipo: modo_offline
+
+Soporte: sin conexion a internet el escaner valido en modo offline con la cache local paso varias veces hoy.

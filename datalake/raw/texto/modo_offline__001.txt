@@ -1,0 +1,4 @@
+fecha: 2026-05-09
+tipo: modo_offline
+
+Reporte de usuario: la sincronizacion pendiente tardo 120 minutos al recuperar la red en el evento del sabado...

@@ -1,0 +1,4 @@
+fecha: 2026-09-17
+tipo: firma_invalida
+
+Guardia de acceso: alguien intento usar una captura modificada del qr y el sistema la rechazo urgente...

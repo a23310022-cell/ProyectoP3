@@ -1,0 +1,4 @@
+fecha: 2026-11-02
+tipo: lectura_camara
+
+Incidencia: lectura lenta en celulares de gama baja, tarda 800 segundos en reconocer no es la primera vez!!

@@ -1,0 +1,4 @@
+fecha: 2026-10-06
+tipo: modo_offline
+
+Guardia de acceso: el modo offline funciona pero no puede revisar revocaciones recientes. el modo offline funciona pero no puede revisar revocaciones recientes paso varias veces hoy!!

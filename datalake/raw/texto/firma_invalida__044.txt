@@ -1,0 +1,4 @@
+fecha: 2026-05-20
+tipo: firma_invalida
+
+Alguien intento usar una captura modificada del qr y el sistema la rechazo paso varias veces hoy!!

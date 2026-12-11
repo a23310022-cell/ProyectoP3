@@ -1,0 +1,4 @@
+fecha: 2026-11-01
+tipo: firma_invalida
+
+Alguien intento usar una captura modificada del qr y el sistema la rechazo. despues de rotar las llaves los codigos viejos marcan firma incorrecta urgente!!

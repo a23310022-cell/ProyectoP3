@@ -1,0 +1,4 @@
+fecha: 2026-10-25
+tipo: firma_invalida
+
+Guardia de acceso: qr alterado detectado: firma invalida en el payload recibido. alguien intento usar una captura modificada del qr y el sistema la rechazo desde android!!

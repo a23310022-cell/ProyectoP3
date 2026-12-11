@@ -1,0 +1,4 @@
+fecha: 2026-07-17
+tipo: rendimiento_servidor
+
+Guardia de acceso: timeout al consultar la base de datos de tokens revocados desde iphone!!

@@ -1,0 +1,4 @@
+fecha: 2026-11-25
+tipo: lectura_camara
+
+Soporte: lectura lenta en celulares de gama baja, tarda 800 segundos en reconocer paso varias veces hoy.

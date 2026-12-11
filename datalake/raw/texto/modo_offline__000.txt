@@ -1,0 +1,4 @@
+fecha: 2026-07-05
+tipo: modo_offline
+
+Guardia de acceso: sin conexion a internet el escaner valido en modo offline con la cache local urgente.

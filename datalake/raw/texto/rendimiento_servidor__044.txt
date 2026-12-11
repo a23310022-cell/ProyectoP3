@@ -1,0 +1,4 @@
+fecha: 2026-08-08
+tipo: rendimiento_servidor
+
+Incidencia: el endpoint de validacion respondio en 5 ms en hora pico. la latencia de la validacion online subio y la fila se hizo larga no es la primera vez.

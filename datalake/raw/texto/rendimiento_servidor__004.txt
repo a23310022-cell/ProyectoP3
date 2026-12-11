@@ -1,0 +1,4 @@
+fecha: 2026-08-27
+tipo: rendimiento_servidor
+
+Soporte: tiempo de respuesta alto del servidor python durante el evento en el evento del sabado...

@@ -1,0 +1,4 @@
+fecha: 2026-09-22
+tipo: modo_offline
+
+Incidencia: registros guardados en local no se subieron al servidor despues de reconectar en la sucursal centro!!

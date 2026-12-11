@@ -1,0 +1,4 @@
+fecha: 2026-09-03
+tipo: modo_offline
+
+La cola de validaciones offline crecio y se duplicaron algunos registros en el evento del sabado!!

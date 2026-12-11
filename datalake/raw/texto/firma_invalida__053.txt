@@ -1,0 +1,4 @@
+fecha: 2026-11-17
+tipo: firma_invalida
+
+Log app react: alguien intento usar una captura modificada del qr y el sistema la rechazo en la sucursal centro!!

@@ -1,0 +1,4 @@
+fecha: 2026-11-26
+tipo: token_expirado
+
+Incidencia: me sale que el qr ya vencio, la ventana de 45 segundos es muy corta en el evento del sabado!!

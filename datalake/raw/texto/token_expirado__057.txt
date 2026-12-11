@@ -1,0 +1,4 @@
+fecha: 2026-08-21
+tipo: token_expirado
+
+Reporte de usuario: token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado. token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado con la version 2.1 de la app...

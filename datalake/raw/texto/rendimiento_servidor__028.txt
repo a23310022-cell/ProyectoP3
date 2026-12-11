@@ -1,0 +1,4 @@
+fecha: 2026-06-19
+tipo: rendimiento_servidor
+
+Incidencia: muchas peticiones simultaneas saturaron la api de verificacion por favor revisar.

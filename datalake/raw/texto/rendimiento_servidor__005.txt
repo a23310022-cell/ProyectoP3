@@ -1,0 +1,4 @@
+fecha: 2026-11-25
+tipo: rendimiento_servidor
+
+Ticket: tiempo de respuesta alto del servidor python durante el evento. el endpoint de validacion respondio en 900 ms en hora pico en la sucursal centro!!

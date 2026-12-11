@@ -1,0 +1,4 @@
+fecha: 2026-05-13
+tipo: token_expirado
+
+Los usuarios reclaman que el codigo caduca mientras hacen fila en la entrada no es la primera vez...

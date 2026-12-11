@@ -1,0 +1,4 @@
+fecha: 2026-08-23
+tipo: modo_offline
+
+Log app react: registros guardados en local no se subieron al servidor despues de reconectar urgente.

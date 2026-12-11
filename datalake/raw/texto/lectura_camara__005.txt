@@ -1,0 +1,4 @@
+fecha: 2026-11-04
+tipo: lectura_camara
+
+Reporte de usuario: la camara trasera no abre en el navegador y no se puede escanear. reflejo en la pantalla del usuario impide leer el codigo no es la primera vez.

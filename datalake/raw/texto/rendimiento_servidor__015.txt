@@ -1,0 +1,4 @@
+fecha: 2026-06-20
+tipo: rendimiento_servidor
+
+La latencia de la validacion online subio y la fila se hizo larga con la version 2.1 de la app.

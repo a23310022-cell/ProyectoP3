@@ -1,0 +1,4 @@
+fecha: 2026-07-06
+tipo: token_expirado
+
+Incidencia: los usuarios reclaman que el codigo caduca mientras hacen fila en la entrada desde android...

@@ -1,0 +1,4 @@
+fecha: 2026-05-06
+tipo: token_expirado
+
+Reporte de usuario: error de expiracion: el timestamp del token es anterior al permitido urgente.

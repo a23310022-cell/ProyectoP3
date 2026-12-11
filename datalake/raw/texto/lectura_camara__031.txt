@@ -1,0 +1,4 @@
+fecha: 2026-07-21
+tipo: lectura_camara
+
+Guardia de acceso: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo en el evento del sabado.

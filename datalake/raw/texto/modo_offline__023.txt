@@ -1,0 +1,4 @@
+fecha: 2026-09-05
+tipo: modo_offline
+
+Ticket: sin conexion a internet el escaner valido en modo offline con la cache local por favor revisar...

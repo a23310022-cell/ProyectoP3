@@ -1,0 +1,4 @@
+fecha: 2026-06-13
+tipo: token_expirado
+
+Guardia de acceso: los usuarios reclaman que el codigo caduca mientras hacen fila en la entrada por favor revisar!!

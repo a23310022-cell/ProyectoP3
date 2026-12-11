@@ -1,0 +1,4 @@
+fecha: 2026-10-04
+tipo: rendimiento_servidor
+
+Ticket: timeout al consultar la base de datos de tokens revocados urgente!!

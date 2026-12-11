@@ -1,0 +1,4 @@
+fecha: 2026-11-30
+tipo: token_expirado
+
+Reporte de usuario: token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado. me sale que el qr ya vencio, la ventana de 900 segundos es muy corta desde android...

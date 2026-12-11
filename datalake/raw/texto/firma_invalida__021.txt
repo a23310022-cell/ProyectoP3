@@ -1,0 +1,4 @@
+fecha: 2026-05-22
+tipo: firma_invalida
+
+Incidencia: la clave publica cacheada en el dispositivo no corresponde a la del servidor!!

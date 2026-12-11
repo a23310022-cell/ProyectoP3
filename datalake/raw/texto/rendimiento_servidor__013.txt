@@ -1,0 +1,4 @@
+fecha: 2026-11-15
+tipo: rendimiento_servidor
+
+Incidencia: el uso de cpu del servidor llego al limite durante el acceso masivo en el evento del sabado!!

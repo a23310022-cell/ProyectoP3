@@ -1,0 +1,4 @@
+fecha: 2026-07-08
+tipo: firma_invalida
+
+Guardia de acceso: despues de rotar las llaves los codigos viejos marcan firma incorrecta. error de integridad al verificar la firma digital del codigo paso varias veces hoy!!

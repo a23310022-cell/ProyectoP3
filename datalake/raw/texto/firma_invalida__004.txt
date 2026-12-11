@@ -1,0 +1,4 @@
+fecha: 2026-10-07
+tipo: firma_invalida
+
+Soporte: despues de rotar las llaves los codigos viejos marcan firma incorrecta. la verificacion ed25519 fallo, la firma no coincide con la clave publica urgente.

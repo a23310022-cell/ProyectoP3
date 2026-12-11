@@ -1,0 +1,4 @@
+fecha: 2026-09-21
+tipo: token_expirado
+
+Ticket: error de expiracion: el timestamp del token es anterior al permitido con la version 2.1 de la app.

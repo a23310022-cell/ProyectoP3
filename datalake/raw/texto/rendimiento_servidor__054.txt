@@ -1,0 +1,4 @@
+fecha: 2026-09-16
+tipo: rendimiento_servidor
+
+Log app react: el uso de cpu del servidor llego al limite durante el acceso masivo desde iphone.

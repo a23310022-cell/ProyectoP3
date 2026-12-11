@@ -1,0 +1,4 @@
+fecha: 2026-08-20
+tipo: lectura_camara
+
+Ticket: la camara no enfoca el qr con poca luz en la entrada desde android.

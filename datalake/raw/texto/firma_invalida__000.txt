@@ -1,0 +1,4 @@
+fecha: 2026-10-21
+tipo: firma_invalida
+
+Incidencia: despues de rotar las llaves los codigos viejos marcan firma incorrecta. qr alterado detectado: firma invalida en el payload recibido paso varias veces hoy...

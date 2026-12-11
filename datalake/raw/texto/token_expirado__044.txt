@@ -1,0 +1,4 @@
+fecha: 2026-11-28
+tipo: token_expirado
+
+Reporte de usuario: me sale que el qr ya vencio, la ventana de 5 segundos es muy corta en la sucursal centro...

@@ -1,0 +1,4 @@
+fecha: 2026-08-27
+tipo: lectura_camara
+
+Log app react: la camara no enfoca el qr con poca luz en la entrada en el evento del sabado.

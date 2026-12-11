@@ -1,0 +1,4 @@
+fecha: 2026-06-12
+tipo: modo_offline
+
+Reporte de usuario: registros guardados en local no se subieron al servidor despues de reconectar por favor revisar.

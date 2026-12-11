@@ -1,0 +1,4 @@
+fecha: 2026-08-10
+tipo: modo_offline
+
+Ticket: la sincronizacion pendiente tardo 10 minutos al recuperar la red. en el estacionamiento no hay señal y la app entra a modo sin conexion desde iphone.

@@ -1,0 +1,4 @@
+fecha: 2026-09-03
+tipo: firma_invalida
+
+Error de integridad al verificar la firma digital del codigo. alguien intento usar una captura modificada del qr y el sistema la rechazo paso varias veces hoy.

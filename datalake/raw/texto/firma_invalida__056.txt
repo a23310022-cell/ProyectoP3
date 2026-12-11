@@ -1,0 +1,4 @@
+fecha: 2026-10-26
+tipo: firma_invalida
+
+Guardia de acceso: error de integridad al verificar la firma digital del codigo desde android...

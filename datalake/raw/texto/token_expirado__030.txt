@@ -1,0 +1,4 @@
+fecha: 2026-09-10
+tipo: token_expirado
+
+Reporte de usuario: error de expiracion: el timestamp del token es anterior al permitido por favor revisar.

@@ -1,0 +1,4 @@
+fecha: 2026-08-13
+tipo: modo_offline
+
+Log app react: la cola de validaciones offline crecio y se duplicaron algunos registros paso varias veces hoy!!

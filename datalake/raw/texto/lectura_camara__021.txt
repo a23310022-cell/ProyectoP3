@@ -1,0 +1,4 @@
+fecha: 2026-11-07
+tipo: lectura_camara
+
+Ticket: la camara trasera no abre en el navegador y no se puede escanear. reflejo en la pantalla del usuario impide leer el codigo desde android!!

@@ -1,0 +1,4 @@
+fecha: 2026-09-10
+tipo: token_expirado
+
+Reporte de usuario: el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado. token fernet rechazado por ttl excedido, el reloj del celular estaba atrasado en la sucursal centro!!

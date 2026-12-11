@@ -1,0 +1,4 @@
+fecha: 2026-05-13
+tipo: rendimiento_servidor
+
+Ticket: tiempo de respuesta alto del servidor python durante el evento. la latencia de la validacion online subio y la fila se hizo larga en la sucursal centro!!

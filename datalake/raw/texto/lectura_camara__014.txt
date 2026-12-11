@@ -1,0 +1,4 @@
+fecha: 2026-11-16
+tipo: lectura_camara
+
+Ticket: reflejo en la pantalla del usuario impide leer el codigo paso varias veces hoy.

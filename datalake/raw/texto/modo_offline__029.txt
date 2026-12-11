@@ -1,0 +1,4 @@
+fecha: 2026-08-04
+tipo: modo_offline
+
+Incidencia: sin conexion a internet el escaner valido en modo offline con la cache local en el evento del sabado...

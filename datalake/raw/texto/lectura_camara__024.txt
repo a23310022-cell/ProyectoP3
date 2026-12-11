@@ -1,0 +1,4 @@
+fecha: 2026-11-19
+tipo: lectura_camara
+
+Guardia de acceso: reflejo en la pantalla del usuario impide leer el codigo. la camara no enfoca el qr con poca luz en la entrada en el evento del sabado.

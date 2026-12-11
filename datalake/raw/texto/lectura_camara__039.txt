@@ -1,0 +1,4 @@
+fecha: 2026-11-18
+tipo: lectura_camara
+
+Guardia de acceso: el escaner no detecta el codigo cuando la pantalla tiene mucho brillo. el escaner no detecta el codigo cuando la pantalla tiene mucho brillo por favor revisar...

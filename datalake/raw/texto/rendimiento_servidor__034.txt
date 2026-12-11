@@ -1,0 +1,4 @@
+fecha: 2026-11-18
+tipo: rendimiento_servidor
+
+Tiempo de respuesta alto del servidor python durante el evento. el endpoint de validacion respondio en 900 ms en hora pico desde iphone!!

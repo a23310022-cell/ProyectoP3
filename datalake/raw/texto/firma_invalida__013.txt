@@ -1,0 +1,4 @@
+fecha: 2026-05-01
+tipo: firma_invalida
+
+Ticket: despues de rotar las llaves los codigos viejos marcan firma incorrecta desde android...

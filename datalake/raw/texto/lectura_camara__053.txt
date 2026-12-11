@@ -1,0 +1,4 @@
+fecha: 2026-10-27
+tipo: lectura_camara
+
+La camara no enfoca el qr con poca luz en la entrada. la camara trasera no abre en el navegador y no se puede escanear en el evento del sabado...

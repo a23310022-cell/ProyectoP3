@@ -1,0 +1,4 @@
+fecha: 2026-11-07
+tipo: firma_invalida
+
+Alguien intento usar una captura modificada del qr y el sistema la rechazo. la clave publica cacheada en el dispositivo no corresponde a la del servidor con la version 2.1 de la app.

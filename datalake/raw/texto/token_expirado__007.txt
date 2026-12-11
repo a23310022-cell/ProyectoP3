@@ -1,0 +1,4 @@
+fecha: 2026-09-27
+tipo: token_expirado
+
+Log app react: me sale que el qr ya vencio, la ventana de 30 segundos es muy corta desde iphone...

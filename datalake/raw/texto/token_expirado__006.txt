@@ -1,0 +1,4 @@
+fecha: 2026-10-06
+tipo: token_expirado
+
+Guardia de acceso: error de expiracion: el timestamp del token es anterior al permitido. el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado por favor revisar.

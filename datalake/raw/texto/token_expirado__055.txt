@@ -1,0 +1,4 @@
+fecha: 2026-06-11
+tipo: token_expirado
+
+Log app react: me sale que el qr ya vencio, la ventana de 30 segundos es muy corta. el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado paso varias veces hoy!!

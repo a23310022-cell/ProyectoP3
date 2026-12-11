@@ -1,0 +1,4 @@
+fecha: 2026-07-13
+tipo: rendimiento_servidor
+
+Ticket: la latencia de la validacion online subio y la fila se hizo larga. muchas peticiones simultaneas saturaron la api de verificacion no es la primera vez.

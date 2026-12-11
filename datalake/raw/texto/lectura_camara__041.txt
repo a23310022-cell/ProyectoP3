@@ -1,0 +1,4 @@
+fecha: 2026-10-13
+tipo: lectura_camara
+
+Guardia de acceso: el qr impreso esta arrugado y la deteccion falla varias veces por favor revisar...

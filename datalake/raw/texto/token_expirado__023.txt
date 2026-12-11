@@ -1,0 +1,4 @@
+fecha: 2026-08-21
+tipo: token_expirado
+
+Ticket: el qr dinamico se regenera muy rapido y la camara no alcanza a leerlo por favor revisar!!

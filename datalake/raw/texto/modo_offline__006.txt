@@ -1,0 +1,4 @@
+fecha: 2026-08-09
+tipo: modo_offline
+
+Registros guardados en local no se subieron al servidor despues de reconectar no es la primera vez!!

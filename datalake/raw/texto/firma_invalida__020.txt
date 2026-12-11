@@ -1,0 +1,4 @@
+fecha: 2026-09-12
+tipo: firma_invalida
+
+Guardia de acceso: error de integridad al verificar la firma digital del codigo con la version 2.1 de la app!!

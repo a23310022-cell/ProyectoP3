@@ -1,0 +1,4 @@
+fecha: 2026-09-20
+tipo: token_expirado
+
+Ticket: me sale que el qr ya vencio, la ventana de 45 segundos es muy corta. me sale que el qr ya vencio, la ventana de 5 segundos es muy corta en la sucursal centro.

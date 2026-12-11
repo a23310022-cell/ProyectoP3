@@ -1,0 +1,4 @@
+fecha: 2026-07-31
+tipo: modo_offline
+
+Soporte: la sincronizacion pendiente tardo 5 minutos al recuperar la red paso varias veces hoy...

@@ -1,0 +1,4 @@
+fecha: 2026-10-17
+tipo: rendimiento_servidor
+
+Guardia de acceso: el endpoint de validacion respondio en 120 ms en hora pico paso varias veces hoy.

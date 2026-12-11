@@ -1,0 +1,4 @@
+fecha: 2026-09-23
+tipo: rendimiento_servidor
+
+Soporte: el endpoint de validacion respondio en 15 ms en hora pico. el uso de cpu del servidor llego al limite durante el acceso masivo...

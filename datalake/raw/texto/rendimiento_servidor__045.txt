@@ -1,0 +1,4 @@
+fecha: 2026-07-20
+tipo: rendimiento_servidor
+
+Ticket: muchas peticiones simultaneas saturaron la api de verificacion en la sucursal centro.

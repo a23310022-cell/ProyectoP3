@@ -1,0 +1,4 @@
+fecha: 2026-05-29
+tipo: firma_invalida
+
+Reporte de usuario: la clave publica cacheada en el dispositivo no corresponde a la del servidor. la clave publica cacheada en el dispositivo no corresponde a la del servidor paso varias veces hoy.

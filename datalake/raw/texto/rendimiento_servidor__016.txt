@@ -1,0 +1,4 @@
+fecha: 2026-09-20
+tipo: rendimiento_servidor
+
+Incidencia: timeout al consultar la base de datos de tokens revocados. el endpoint de validacion respondio en 900 ms en hora pico en la sucursal centro.

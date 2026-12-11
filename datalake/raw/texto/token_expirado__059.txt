@@ -1,0 +1,4 @@
+fecha: 2026-05-22
+tipo: token_expirado
+
+Incidencia: el codigo qr expiro antes de que el guardia lo escaneara, marca token caducado en el evento del sabado.

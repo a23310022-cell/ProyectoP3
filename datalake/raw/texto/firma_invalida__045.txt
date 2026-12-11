@@ -1,0 +1,4 @@
+fecha: 2026-08-24
+tipo: firma_invalida
+
+Log app react: qr alterado detectado: firma invalida en el payload recibido con la version 2.1 de la app!!

@@ -1,0 +1,4 @@
+fecha: 2026-07-12
+tipo: rendimiento_servidor
+
+Soporte: timeout al consultar la base de datos de tokens revocados en el evento del sabado...

@@ -1,0 +1,4 @@
+fecha: 2026-07-21
+tipo: modo_offline
+
+Soporte: registros guardados en local no se subieron al servidor despues de reconectar. registros guardados en local no se subieron al servidor despues de reconectar desde android!!

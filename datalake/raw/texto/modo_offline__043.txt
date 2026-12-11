@@ -1,0 +1,4 @@
+fecha: 2026-07-17
+tipo: modo_offline
+
+Log app react: la sincronizacion pendiente tardo 45 minutos al recuperar la red. sin conexion a internet el escaner valido en modo offline con la cache local en la sucursal centro!!

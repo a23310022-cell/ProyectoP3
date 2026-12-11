@@ -1,0 +1,4 @@
+fecha: 2026-07-12
+tipo: modo_offline
+
+Ticket: la cola de validaciones offline crecio y se duplicaron algunos registros paso varias veces hoy.

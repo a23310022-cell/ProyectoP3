@@ -1,0 +1,4 @@
+fecha: 2026-07-03
+tipo: rendimiento_servidor
+
+Soporte: la latencia de la validacion online subio y la fila se hizo larga desde android...

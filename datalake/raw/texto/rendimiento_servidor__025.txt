@@ -1,0 +1,4 @@
+fecha: 2026-07-12
+tipo: rendimiento_servidor
+
+Soporte: muchas peticiones simultaneas saturaron la api de verificacion con la version 2.1 de la app!!

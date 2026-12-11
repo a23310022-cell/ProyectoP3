@@ -1,0 +1,4 @@
+fecha: 2026-10-05
+tipo: lectura_camara
+
+Log app react: lectura lenta en celulares de gama baja, tarda 45 segundos en reconocer. lectura lenta en celulares de gama baja, tarda 5 segundos en reconocer en el evento del sabado!!

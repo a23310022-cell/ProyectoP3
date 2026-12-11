@@ -1,0 +1,4 @@
+fecha: 2026-09-05
+tipo: rendimiento_servidor
+
+Ticket: el uso de cpu del servidor llego al limite durante el acceso masivo en la sucursal centro!!

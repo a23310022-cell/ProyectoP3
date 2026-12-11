@@ -1,0 +1,4 @@
+fecha: 2026-07-15
+tipo: rendimiento_servidor
+
+Guardia de acceso: muchas peticiones simultaneas saturaron la api de verificacion paso varias veces hoy.

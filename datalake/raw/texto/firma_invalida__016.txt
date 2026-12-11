@@ -1,0 +1,4 @@
+fecha: 2026-05-24
+tipo: firma_invalida
+
+Ticket: alguien intento usar una captura modificada del qr y el sistema la rechazo en el evento del sabado.

@@ -1,0 +1,4 @@
+fecha: 2026-07-08
+tipo: lectura_camara
+
+Guardia de acceso: lectura lenta en celulares de gama baja, tarda 30 segundos en reconocer en el evento del sabado!!

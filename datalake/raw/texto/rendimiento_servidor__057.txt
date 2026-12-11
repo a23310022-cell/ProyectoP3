@@ -1,0 +1,4 @@
+fecha: 2026-11-14
+tipo: rendimiento_servidor
+
+Soporte: el endpoint de validacion respondio en 800 ms en hora pico por favor revisar.

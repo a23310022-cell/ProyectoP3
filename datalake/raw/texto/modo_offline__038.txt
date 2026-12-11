@@ -1,0 +1,4 @@
+fecha: 2026-05-05
+tipo: modo_offline
+
+Reporte de usuario: sin conexion a internet el escaner valido en modo offline con la cache local urgente...

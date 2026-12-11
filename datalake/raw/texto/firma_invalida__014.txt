@@ -1,0 +1,4 @@
+fecha: 2026-05-09
+tipo: firma_invalida
+
+Soporte: despues de rotar las llaves los codigos viejos marcan firma incorrecta desde iphone!!

@@ -1,0 +1,4 @@
+fecha: 2026-05-27
+tipo: modo_offline
+
+Reporte de usuario: sin conexion a internet el escaner valido en modo offline con la cache local. la cola de validaciones offline crecio y se duplicaron algunos registros paso varias veces hoy...

@@ -1,0 +1,4 @@
+fecha: 2026-07-03
+tipo: modo_offline
+
+Reporte de usuario: en el estacionamiento no hay señal y la app entra a modo sin conexion. en el estacionamiento no hay señal y la app entra a modo sin conexion en el evento del sabado...

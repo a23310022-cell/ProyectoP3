@@ -1,0 +1,4 @@
+fecha: 2026-05-26
+tipo: lectura_camara
+
+Ticket: la camara trasera no abre en el navegador y no se puede escanear con la version 2.1 de la app.

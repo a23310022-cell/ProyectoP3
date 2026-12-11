@@ -1,0 +1,4 @@
+fecha: 2026-08-22
+tipo: token_expirado
+
+Log app react: me sale que el qr ya vencio, la ventana de 800 segundos es muy corta por favor revisar...
